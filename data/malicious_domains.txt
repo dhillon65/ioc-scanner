@@ -1,0 +1,4 @@
+evil-domain.com
+malwarehost.org
+badsite.net
+phishing-login.com
